@@ -10,3 +10,4 @@
 .env.local
 .env
 sample-data/
+local-notes.md
