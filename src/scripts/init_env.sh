@@ -19,6 +19,7 @@ docker compose up -d
 
 echo "Creating buckets..."
 aws s3 mb s3://aws-bucket
+
 echo "Azure container"
 az storage container create --name azure-container --connection-string "$AZURE_STORAGE_CONNECTION_STRING"
 

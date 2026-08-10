@@ -1,0 +1,16 @@
+{
+  "Name": "Blob Transfer Operator",
+  "IsCustom": true,
+  "Description": "Read, write, delete, and list blobs in the transfer container. Azure equivalent of infra/policies/aws/s3-transfer-policy.json.",
+  "Actions": [],
+  "NotActions": [],
+  "DataActions": [
+    "Microsoft.Storage/storageAccounts/blobServices/containers/blobs/read",
+    "Microsoft.Storage/storageAccounts/blobServices/containers/blobs/write",
+    "Microsoft.Storage/storageAccounts/blobServices/containers/blobs/delete"
+  ],
+  "NotDataActions": [],
+  "AssignableScopes": [
+    "/subscriptions/<subscription-id>/resourceGroups/<resource-group>/providers/Microsoft.Storage/storageAccounts/<storage-account>/blobServices/default/containers/multi-cloud-transfer-demo"
+  ]
+}
